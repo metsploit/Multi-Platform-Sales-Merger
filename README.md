@@ -133,12 +133,6 @@ The workbook's data model relates `Weekly_sales.location_1` to `Refrence_2.Sourc
 
 Not verified: behaviour on Excel for Mac or older Excel versions.
 
-## Screenshots
-
-`[ADD SCREENSHOT: Config sheet]`
-`[ADD SCREENSHOT: Which File to include]`
-`[ADD SCREENSHOT: Final combined table]`
-`[ADD SCREENSHOT: Pivot]`
 
 ## Limitations
 
@@ -152,6 +146,3 @@ Not verified: behaviour on Excel for Mac or older Excel versions.
 - Shipped Units is converted to whole numbers.
 - Periods are labels taken from the dates you enter; the tool does not split a file into days, weeks or months.
 
-## License
-
-`[ADD LICENSE: not specified yet]`
